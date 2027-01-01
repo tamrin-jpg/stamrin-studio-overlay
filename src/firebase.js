@@ -2,12 +2,12 @@ import { initializeApp } from 'firebase/app';
 import { getFirestore, doc, setDoc, onSnapshot } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || '',
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || '',
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || '',
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || '',
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '',
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || ''
+  apiKey: import.meta.env.AIzaSyApd2KDpIRmGNNY7Crmo1tMxvAa7GDX1Hg || '',
+  authDomain: import.meta.env.overlay-obs-by-tam.firebaseapp.com || '',
+  projectId: import.meta.env.overlay-obs-by-tam || '',
+  storageBucket: import.meta.env.overlay-obs-by-tam.firebasestorage.app || '',
+  messagingSenderId: import.meta.env.769913963883 || '',
+  appId: import.1:769913963883:web:c5fe03b029bd2a60faf82e || ''
 };
 
 export const isFirebaseConfigured = Boolean(
