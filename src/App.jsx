@@ -788,7 +788,7 @@ export default function App() {
                 {/* Widget List */}
                 <div className="lg:col-span-7 space-y-3">
                   {config.widgets.map((w) => {
-                    const localUrl = `http://127.0.0.1:5173${w.urlPath}`;
+                    const localUrl = `https://tamrin-studio-overlay.vercel.app/${w.urlPath}`;
                     const selected = selectedWidgetId === w.id;
                     return (
                       <div
@@ -1040,7 +1040,7 @@ export default function App() {
                     <ExternalLink className="w-4 h-4" /> Buka Dock melayang
                   </button>
                   <button
-                    onClick={() => copyText('http://127.0.0.1:5173/?mode=dock', 'dock-url')}
+                    onClick={() => copyText('https://tamrin-studio-overlay.vercel.app//?mode=dock', 'dock-url')}
                     className="flex items-center gap-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 px-4 py-2 text-xs font-semibold"
                   >
                     <Copy className="w-4 h-4" /> Salin link buat OBS
